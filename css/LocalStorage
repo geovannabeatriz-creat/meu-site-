@@ -1,0 +1,32 @@
+let mensagens = JSON.parse(localStorage.getItem("mensagens")) || [];
+
+function validateForm(event) {
+  event.preventDefault();
+  const nome = document.getElementById("nome").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const mensagem = document.getElementById("mensagem").value.trim();
+
+  if (!nome || !email || !mensagem) {
+    alert("Preencha todos os campos!");
+    return;
+  }
+
+  mensagens.push({ nome, email, mensagem });
+  localStorage.setItem("mensagens", JSON.stringify(mensagens));
+
+  alert("Mensagem salva localmente!");
+  document.getElementById("contatoForm").reset();
+}const homeSection = document.getElementById('home');
+const aboutSection = document.getElementById('about');
+
+function mostrarSecao(secao) {
+  homeSection.style.display = 'none';
+  aboutSection.style.display = 'none';
+  
+  secao.style.display = 'block';
+}
+
+// Navegação
+document.getElementById('linkHome').addEventListener('click', () => mostrarSecao(homeSection));
+document.getElementById('linkAbout').addEventListener('click', () => mostrarSecao(aboutSection));
+

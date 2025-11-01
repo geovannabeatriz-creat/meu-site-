@@ -1,0 +1,22 @@
+@import url('variables.css');
+
+/* Reset leve + base */
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial; color: var(--neutral-900); line-height: 1.5; }
+h1,h2,h3,h4 { margin: 0 0 var(--space-2) 0; font-weight: 700; }
+h1 { font-size: var(--fs-xxl); }
+h2 { font-size: var(--fs-xl); }
+h3 { font-size: var(--fs-lg); }
+p { margin: 0 0 var(--space-2) 0; }
+
+/* Imagens e links */
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--green-700); text-decoration: none; }
+a:focus { outline: 3px solid var(--green-700); outline-offset: 2px; }
+
+/* Formulários */
+input, textarea, select, button { font: inherit; }
+label { display: block; margin-bottom: 8px; font-size: var(--fs-sm); }
+
+/* Container utilitário */
+.container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-2); }
